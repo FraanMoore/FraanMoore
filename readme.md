@@ -36,7 +36,8 @@
 <br/>
 
 ### Resume 🤞🏻
-<a href="https://drive.google.com/drive/folders/1mbwMJKVBxlCFgVhDxjCduZQL18wmh9ad?usp=sharing">Click here</a>
+<a href="[https://drive.google.com/drive/folders/1mbwMJKVBxlCFgVhDxjCduZQL18wmh9ad?usp=sharing](https://drive.google.com/file/d/1T4M-I_ohj0hFdAsi_Cm9UcPwG1Kfhgkj/view?usp=drive_link)">Click here for Full Stack in English</a>
+<a href="[https://drive.google.com/drive/folders/1mbwMJKVBxlCFgVhDxjCduZQL18wmh9ad?usp=sharing](https://drive.google.com/file/d/1T4M-I_ohj0hFdAsi_Cm9UcPwG1Kfhgkj/view?usp=drive_link)](https://drive.google.com/file/d/15h_SXa_G-Im120-W9rgTi6ivjW9QxBA0/view?usp=drive_link)">Presiona aquí para FullStac en Español</a>
 
 ### My stats 🚀
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FraanMoore)](https://github.com/fraanmoore/github-readme-stats)
