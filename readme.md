@@ -1,3 +1,4 @@
+<img src="./img/banner.png" alt="Francisca Moore" width="100%">
 # Hi!, I'm Fran 👋 
 
 
@@ -19,6 +20,11 @@ Before software, I worked in finance operations at a travel company, where I cle
 **Also:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Vite · Tailwind · Git
 **Languages:** Spanish (native) · English (fluent) · Portuguese (basic)
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,redux,py,fastapi,postgres,tailwind,vite,swift,git&perline=10" alt="TypeScript, React, Redux, Python, FastAPI, PostgreSQL, Tailwind, Vite, Swift, Git">
+</p>
+
+
 ## Projects I'm proud of
 
 ### [shelfie](https://github.com/FraanMoore/shelfie)
@@ -29,10 +35,16 @@ I built it **without AI assistance on purpose**, to build real confidence design
 ### [CV_Generator](https://github.com/FraanMoore/CV_Generator)
 A tool that generates tailored CVs, as a Python CLI or through a FastAPI + React app, using the Anthropic SDK to rewrite content.
 The most useful lesson came from the bugs: AI-generated text was mutating my source CV object and quietly corrupting the validation that ran after it. Now I treat model output as untrusted input and never let it write back into the data it came from.
+
+<img width="1380" height="818" alt="Screenshot 2026-12-09 at 15 28 42" src="https://github.com/user-attachments/assets/a42f71e8-83f0-4f9e-825a-1290bbfee6fd" />
  
 ### TV_app [TV_app](https://github.com/FraanMoore/tv_app)
 A macOS app that turns my MacBook and a monitor into a TV, with my iPhone as the remote. I didn't want to buy an Apple TV, so I solved it with code and what I already had.
 I chose native Swift over Electron: SwiftUI + WKWebView so streaming sites play inside the app, plus a small Hummingbird server running inside it. From my phone I open a web remote that switches services and has app buttons, arrows/OK/back, a trackpad with click and a text keyboard. Next up: a Siri Shortcut so I can just say "TV mode".
+
+https://github.com/user-attachments/assets/3c674dc8-2227-4910-81c2-60ff47b966e8
+<img width="603" height="1311" alt="Screenshot 2026-12-09 at 15 37 41" src="https://github.com/user-attachments/assets/b1fd9ea5-cd4a-428a-a037-141b9e786f73" />
+
 
 ## How I work
  
@@ -54,6 +66,18 @@ I studied tourism and hotel administration before I ever wrote a line of JavaScr
 
 ## Let's talk
  
-- 📫 **Email:** fraanmoore@gmail.com
-- 💼 **LinkedIn:** [francisca-moore-morales](https://www.linkedin.com/in/francisca-moore-morales/?locale=en-US)
-- 📄 **Resume:** [English](https://drive.google.com/file/d/1wv4wFlJG1FgFESYR7_Ul02aX3NZDwDIQ/view?usp=drive_link) · [Español](https://drive.google.com/file/d/1tzLVBQIgiPa6Qd0eiC3pJcOfLzEiEIKN/view?usp=sharing)
+<p align="center">
+  <img alt="Open to remote roles" src="https://img.shields.io/badge/Open%20to-Remote%20roles-2ea44f?style=for-the-badge">
+  <img alt="Based in Chile" src="https://img.shields.io/badge/Based%20in-Chile-0969da?style=for-the-badge">
+  <img alt="English: fluent" src="https://img.shields.io/badge/English-Fluent-8250df?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/francisca-moore-morales/?locale=en-US"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:fraanmoore@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hi-555555?style=for-the-badge&logo=gmail&logoColor=white"></a>
+ <h5>Resume</h5>
+ <h6>English</h6> 
+ <a href="https://drive.google.com/file/d/1wv4wFlJG1FgFESYR7_Ul02aX3NZDwDIQ/view?usp=drive_link" alt="English"></a>
+ <h6>Español</h6>
+ <a href="https://drive.google.com/file/d/1tzLVBQIgiPa6Qd0eiC3pJcOfLzEiEIKN/view?usp=sharing" alt="Español"></a>
+</p>
