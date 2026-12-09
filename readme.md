@@ -1,5 +1,10 @@
-<img src="./img/banner.png" alt="Francisca Moore" width="100%">
-# Hi!, I'm Fran 👋 
+<p align="center">
+  <img src="./profile/banner.svg" alt="Francisca Moore - Frontend & Full-Stack Engineer" width="100%" />
+</p>
+
+### Hi, I'm Fran 👋
+
+Frontend & Full-Stack Engineer with **US health-tech experience**, building reliable interfaces in **React + TypeScript** and clean APIs with **Python + FastAPI**. Based in Chile (US-friendly timezone), fluent in English, and open to remote roles.
 
 
 ## React + TypeScript dev with US health-tech experience. I also build FastAPI backends. Chile-based, English-fluent, open to remote work.
